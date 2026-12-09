@@ -1,0 +1,6 @@
+{
+  "name": "Tallyline",
+  "description": "Personal and studio cashflow ledger, monthly budget tracker, and 12-month runway planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
